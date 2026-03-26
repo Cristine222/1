@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Science Basics</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(-45deg, #e0f7fa, #ffffff, #b2ebf2, #e1f5fe);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 30px;
+    background: rgba(0, 105, 92, 0.9);
+    color: white;
+    animation: fadeDown 1s ease;
+}
+
+header h1 {
+    font-size: 2.5em;
+}
+
+/* CONTAINER */
+.container {
+    padding: 30px;
+    display: grid;
+    gap: 25px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    animation: fadeUp 1s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* IMAGE */
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* CONTENT */
+.card-content {
+    padding: 20px;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+    color: #00695c;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #00695c;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #004d40;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #00695c;
+    color: white;
+    margin-top: 20px;
+}
+
+/* ANIMATIONS */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>🔬 Science Basics</h1>
+    <p>Explore Biology, Chemistry, and Physics</p>
+</header>
+
+<div class="container">
+
+    <!-- BIOLOGY -->
+    <div class="card">
+        <img src="images/36.jpg" alt="Biology">
+        <div class="card-content">
+            <h2>🧬 Biology</h2>
+            <p>Biology is the study of living organisms such as humans, animals, and plants.</p>
+            <a href="#" class="btn">Learn More</a>
+        </div>
+    </div>
+
+    <!-- CHEMISTRY -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1603126857599-f6e157fa2fe6" alt="Chemistry">
+        <div class="card-content">
+            <h2>⚗️ Chemistry</h2>
+            <p>Chemistry studies substances, their properties, and how they react with each other.</p>
+            <a href="#" class="btn">Learn More</a>
+        </div>
+    </div>
+
+    <!-- PHYSICS -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1581093588401-22a0f1a0f3b7" alt="Physics">
+        <div class="card-content">
+            <h2>⚡ Physics</h2>
+            <p>Physics explains motion, energy, force, and the laws that govern the universe.</p>
+            <a href="#" class="btn">Learn More</a>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Science Learning Hub</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,662 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.logo span {
+    color: #2563eb;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #2563eb;
+}
+
+/* BUTTON */
+.btn {
+    background: #2563eb;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background: #1e40af;
+}
+
+/* HERO */
+.hero {
+    height: 60vh;
+    background: url('images/2.webp') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay {
+    text-align: center;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.overlay h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    background: #2563eb;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* CONTENT */
+.content {
+    padding: 50px 40px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+/* GRID */
+.edu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* CARD */
+.edu-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.edu-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.edu-card h3 {
+    margin-bottom: 10px;
+}
+
+.edu-card p,
+.edu-card ul {
+    font-size: 14px;
+    color: #555;
+}
+
+.edu-card ul {
+    padding-left: 18px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: white;
+    border-top: 1px solid #eee;
+    margin-top: 30px;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    color: #333;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: #1f2937;
+    color: #fff;
+    padding: 25px 20px;
+    position: fixed;
+}
+
+.sidebar h2 {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-bottom: 18px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.sidebar a:hover {
+    color: #fff;
+    padding-left: 5px;
+}
+
+/* MAIN */
+.main {
+    margin-left: 220px;
+    width: 100%;
+    padding: 30px;
+}
+
+/* TOPBAR */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.topbar h2 {
+    font-weight: 500;
+}
+
+.topbar input {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    width: 220px;
+}
+
+/* GRID */
+.courses {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+/* CARD */
+.course-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+/* IMAGE */
+.course-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* CONTENT */
+.course-content {
+    padding: 15px;
+}
+
+/* BADGE */
+.badge {
+    font-size: 11px;
+    color: #2563eb;
+    background: #e0ecff;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+/* TITLE */
+.course-content h3 {
+    margin: 10px 0 5px;
+    font-size: 15px;
+}
+
+/* TEXT */
+.course-content p {
+    font-size: 13px;
+    color: #666;
+}
+
+/* BUTTON */
+.course-content button {
+    margin-top: 12px;
+    width: 100%;
+    padding: 9px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.course-content button:hover {
+    background: #1e40af;
+}
+/* PAGE FADE */
+body {
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+/* SCROLL ANIMATION BASE */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.6s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* STAGGER EFFECT */
+.reveal:nth-child(1) { transition-delay: 0.1s; }
+.reveal:nth-child(2) { transition-delay: 0.2s; }
+.reveal:nth-child(3) { transition-delay: 0.3s; }
+.reveal:nth-child(4) { transition-delay: 0.4s; }
+
+/* HERO ANIMATION */
+.hero h1 {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeHero 1s ease forwards;
+}
+
+.hero p {
+    opacity: 0;
+    animation: fadeHero 1s ease forwards;
+    animation-delay: 0.3s;
+}
+
+@keyframes fadeHero {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* NAVBAR SCROLL EFFECT */
+.navbar.scrolled {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* BUTTON ANIMATION */
+button, .btn, .hero-btn {
+    transition: 0.3s;
+}
+
+button:hover, .btn:hover, .hero-btn:hover {
+    transform: translateY(-2px);
+}
+/* SECTION BACKGROUND */
+.content {
+    padding: 60px 40px;
+    background: linear-gradient(to bottom, #f5f7fa, #eef2f7);
+}
+
+/* TITLE */
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 26px;
+    position: relative;
+}
+
+/* ANIMATED UNDERLINE */
+.section-title::after {
+    content: "";
+    width: 60px;
+    height: 3px;
+    background: #2563eb;
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 10px;
+    animation: expandLine 1s ease;
+}
+
+@keyframes expandLine {
+    from { width: 0; }
+    to { width: 60px; }
+}
+
+/* GRID */
+.edu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.edu-card {
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    transition: 0.4s;
+    transform: translateY(40px);
+    opacity: 0;
+}
+
+/* HOVER EFFECT */
+.edu-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+/* TEXT */
+.edu-card h3 {
+    margin-bottom: 10px;
+}
+
+.edu-card p,
+.edu-card ul {
+    font-size: 14px;
+    color: #555;
+}
+
+/* ANIMATION ACTIVE */
+.edu-card.show {
+    transform: translateY(0);
+    opacity: 1;
+}
+/* FLOATING CARDS */
+.edu-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 20px;
+    border: none;
+
+    /* soft floating shadow */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+
+    /* animation */
+    transition: all 0.35s ease;
+
+    /* initial animation */
+    transform: translateY(30px);
+    opacity: 0;
+}
+
+/* FLOAT ON LOAD */
+.edu-card.show {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* HOVER FLOAT EFFECT */
+.edu-card:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+/* General Body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Sticky Header / Navbar */
+header {
+    position: sticky;
+    top: 0;
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 15px 0;
+    text-align: center;
+    z-index: 1000;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+nav {
+    margin-top: 5px;
+}
+
+nav a {
+    color: #ecf0f1;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Container for all sections */
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* Sections */
+section {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #2980b9;
+    margin-top: 0;
+}
+
+ul {
+    margin-left: 20px;
+}
+
+/* Example box */
+.example {
+    background-color: #59d0ed;
+    padding: 10px;
+    border-left: 5px solid #3498db;
+    margin: 10px 0;
+}
+
+/* Lesson Image */
+.lesson-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background-color: #2c3e50;
+    color: #fff;
+    margin-top: 30px;
+}
+
+/* Optional: Smooth scroll for navbar links */
+html {
+    scroll-behavior: smooth;
+}
+.container {
+    display: flex;            /* Enables Flexbox */
+    justify-content: space-between; /* Pushes content to far left and far right */
+    align-items: flex-start;  /* Keeps them aligned at the top */
+    padding: 50px 5%;         /* Adds some breathing room on the sides */
+    gap: 40px;                /* Adds a gap between the text and the image */
+}
+
+.left-content {
+    flex: 1;                  /* Allows the text to take up the available space */
+}
+
+.right-side {
+    flex: 0 0 400px;         /* Keeps the right side at a fixed width (e.g., 400px) */
+}
+
+/* Responsive: Stack them on top of each other on small screens */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    .right-side {
+        flex: 1;
+        width: 100%;
+    }
+}
+/* PREMIUM FLOATING BACK BUTTON */
+.back-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 18px;
+    text-decoration: none;
+    color: #111;
+
+    border-radius: 50%;
+
+    /* glass effect */
+    background: rgba(166, 53, 53, 0.7);
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,0.4);
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+
+    z-index: 1000;
+
+    transition: all 0.3s ease;
+
+    /* slide-in animation */
+    transform: translateX(-60px);
+    opacity: 0;
+}
+
+/* SHOW ON LOAD */
+.back-btn.show {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+/* HOVER EFFECT */
+.back-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* CLICK EFFECT */
+.back-btn:active {
+    transform: scale(0.95);
+}
+/* HEADER FIX */
+.header {
+    height: 220px;
+    padding: 40px;
+    margin-top: 30px;
+    border-radius: 20px;
+}
+
+/* BACK BUTTON FIX */
+.back-btn {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 9999;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background: linear-gradient(-45deg, #7788a0, #e4ecf7, #94c5f5, #101922);
+    background-size: 400% 400%;
+
+    animation: gradientMove 10s ease infinite;
+}
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+        animation: gradientMove 10s ease infinite;
+-webkit-animation: gradientMove 10s ease infinite;
+}
+
+}
+

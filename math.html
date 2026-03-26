@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mathematics</title>
+
+<style>
+:root {
+    --bg-color: #f4f4f4;
+    --card-bg: #ffffff;
+    --header-bg: #000000;
+    --text-main: #333333;
+    --text-muted: #666666;
+    --accent: #392626;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--bg-color);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* ✅ BACK BUTTON (FIXED TOP LEFT) */
+.back-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: white;
+    color: black;
+    text-decoration: none;
+
+    border-radius: 50%;
+    font-size: 18px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    z-index: 9999;
+
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    transform: scale(1.1);
+}
+
+/* CONTAINER */
+.container {
+    max-width: 900px;
+    width: 100%;
+}
+
+/* HERO */
+.hero-card {
+    border-radius: 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+
+    height: 260px; /* ✅ smaller */
+    margin-top: 30px;
+
+    background: linear-gradient(to right, rgba(179,93,93,0.8), rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1509228627152-72ae9ae6848d') center/cover;
+}
+
+.hero-content {
+    padding: 40px;
+}
+
+.hero-title {
+    font-size: 2.2rem;
+    margin: 0;
+}
+
+.hero-subtitle {
+    color: var(--accent);
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* DESCRIPTION */
+.description-section {
+    padding: 30px 10px;
+}
+
+.course-title-main {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* LECTURES */
+.lectures-header {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 30px 10px;
+}
+
+.lecture-card {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.lecture-thumbnail {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.lecture-info h3 {
+    margin: 0 0 10px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .lecture-card {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ✅ BACK BUTTON (GOES TO COURSES PAGE) -->
+<a href="index2.html" class="back-btn">⬅</a>
+
+<div class="container">
+
+<header class="hero-card">
+    <div class="hero-content">
+        <h1 class="hero-title">The Fundamentals of Mathematics</h1>
+        <div class="hero-subtitle">ALGEBRA</div>
+    </div>
+</header>
+
+<section class="description-section">
+    <div class="course-title-main">
+        🧠 What You Learn <br>
+        Understanding Numbers <br>
+        Knowing how numbers behave
+    </div>
+    <p>
+        Mathematics fundamentals are the core skills used in everyday calculations.
+    </p>
+</section>
+
+<div class="lectures-header">Lectures</div>
+
+<div class="lecture-card">
+    <img src="images/30.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>1. Foundations of Algebra</h3>
+        <p>In our introductory lecture, Dr. Robert Snellman lays the foundation for understanding algebra by tracing its historical roots and highlighting its power as a language for representing quantities using variables and symbols. He illustrates the real-world relevance of algebraic expressions, equations, and inequalities through practical examples—such as calculating sales commissions and wages. The lecture concludes with a comprehensive discussion of inequality notation and solving techniques, emphasizing the importance of understanding when and why inequality signs flip during algebraic manipulations.</p>
+    </div>
+</div>
+
+<div class="lecture-card">
+    <img src="images/32.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>2. Linear Equations</h3>
+        <p>In lecture two, we study linear equations in two variables, focusing on their graphical representation in the Cartesian coordinate system and key characteristics such as slope, x-intercepts, and y-intercepts. We examine how to convert equations into slope-intercept form (y = mx + b) for easier graphing, and discuss practical applications through a physics example involving velocity and time. The lecture concludes by emphasizing how mathematical models, despite their simplifying assumptions, help us understand and approximate real-world phenomena.</p>
+    </div>
+</div>
+
+<div class="lecture-card">
+    <img src="images/33.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>3. Rules of Exponents</h3>
+        <p>In lecture three, we learn the fundamental rules of algebraic operations, focusing on exponents and their properties. We examine key concepts including zero exponents, negative exponents, and fractional exponents (roots), demonstrating how these rules apply to solving equations and real-world applications. Dr. Snellman includes practical examples of exponential relationships in compound interest calculations and drug half-life modeling, introducing the concept of functions.</p>
+    </div>
+</div>
+
+<div class="lecture-card">
+    <img src="images/34.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>4. Functions</h3>
+        <p>In lecture four, we delve into the concept of functions, exploring their definition, notation, and properties. We examine domain and range, discuss techniques for graphing functions, and introduce arithmetic operations on functions, including the important concept of function composition. The lecture concludes by addressing the question of invertibility, highlighting the conditions under which a function can be inverted and the significance of restricting the domain to achieve invertibility.</p>
+    </div>
+</div>
+
+<div class="lecture-card">
+    <img src="images/35.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>5. Polynomials</h3>
+        <p>In lecture five, Dr. Snellman explores polynomials, beginning with their definition as expressions containing multiple terms with variables raised to various powers, and examines their classification by degree. We delve into the arithmetic operations of polynomials, focusing particularly on addition, subtraction, multiplication, and long division, while drawing parallels between polynomial division and integer division. The lecture concludes with a discussion of polynomial factoring and its real-world applications in cryptography and encryption.</p>
+    </div>
+</div>
+
+</div>
+
+</body>
+</html>
